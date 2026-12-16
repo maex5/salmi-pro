@@ -2,7 +2,7 @@
 
 import Image from 'next/image';
 import { experiences, type ExperienceItem } from '@/data/experience';
-import { buzzwordGroups, type BuzzwordGroup } from '@/data/buzzwords';
+import { buzzwordGroups } from '@/data/buzzwords';
 
 const ExperienceCard = ({ experience }: { experience: ExperienceItem }) => (
   <div className="glass-card p-6 mb-6 animate-fade-in">
@@ -29,7 +29,8 @@ const ExperienceCard = ({ experience }: { experience: ExperienceItem }) => (
             return (
               <span
                 key={tech}
-                className={`text-xs px-3 py-1 rounded-full ${group?.color || 'from-gray-400/20 to-gray-400/20 border-gray-400/40'} border border-opacity-40`}
+                className="text-xs px-3 py-1 rounded-full border text-gray-200 bg-white/5"
+                style={{ borderColor: group?.color.borderColor ?? 'rgba(156,163,175,0.4)' }}
               >
                 {tech}
               </span>

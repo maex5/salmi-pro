@@ -1,17 +1,22 @@
-import { judges } from "./judges";
-
 export interface Award {
   title: string;
   company: string;
   year: string;
   description: string;
-  logo: string;
+  logo?: string;
   bgColor?: string;
   links?: { text: string; url: string }[];
   buzzwords?: string[];
 }
 
 export const awards: Award[] = [
+  {
+    title: 'Top 8 - Red Bull Tetris® National Final',
+    company: 'Red Bull',
+    year: '2025',
+    description: 'Reached the top 8 in the Finnish national final of Red Bull Tetris.',
+    bgColor: '#1f2937'
+  },
   {
     title: 'Schibsted Sales Awards nomination 2019',
     company: 'Tori.fi / Schibsted',
@@ -30,7 +35,6 @@ export const awards: Award[] = [
     bgColor: '#000000',
     links: [
       { text: 'SignSpace', url: 'https://signspace.fi/' },
-      { text: 'KIRA-digi', url: 'http://www.kiradigi.fi/etusivu.html' },
       { text: 'Tilaajavastuu', url: 'https://www.tilaajavastuu.fi/en/' },
       { text: 'Ultrahack', url: 'http://www.ultrahack.org/' }
     ],
@@ -54,9 +58,6 @@ export const awards: Award[] = [
     logo: '/ultrahack.png',
     bgColor: '#000000',
     links: [
-      { text: 'browser', url: 'http://salmi.pro/ject/fall/' },
-      { text: 'phone', url: 'http://salmi.pro/ject/fall/demo/iphone/' },
-      { text: 'smartwatch', url: 'http://salmi.pro/ject/fall/demo/polar/' },
       { text: 'Ultrahack', url: 'http://www.ultrahack.org/' }
     ],
     buzzwords: ['JavaScript', 'React', 'Product Innovation', 'UI/UX', 'API Integration']
@@ -72,35 +73,15 @@ export const awards: Award[] = [
     buzzwords: ['Product Innovation', 'Project Management']
   },
   {
-    title: '#1 - First place in Qvik speed coding challenge',
-    company: 'Ultrahack',
-    year: '2016',
-    description: 'An algorithm based puzzle where you had to use JS-commands to solve a maze.',
-    logo: '/ultrahack.png',
-    bgColor: '#000000',
-    links: [{ text: 'Qvik', url: 'http://qvik.fi' }],
-    buzzwords: ['JavaScript', 'Automation']
-  },
-  {
     title: '#1 - First place',
     company: 'Wellbeing Hackathon',
     year: '2016',
-    description: 'We made a Raspberry Pi + webcam solution that detects if an elderly person falls on the floor. Check out the solution and more info about the Wellbeing Hackathon.',
+    description: 'We made a Raspberry Pi + webcam solution that detects if an elderly person falls on the floor. More info about the Wellbeing Hackathon.',
     logo: '/hyvinvointi.png',
     bgColor: '#000000',
     links: [
-      { text: 'solution', url: 'http://tunn.us/arduino/falldetector2.php' },
       { text: 'Wellbeing Hackathon', url: 'http://hyvinvointihack.fi/ratkaisut-solutions-2016/' }
     ],
     buzzwords: ['AI Tools', 'JavaScript', 'Data Analytics', 'Product Innovation']
-  },
-  {
-    title: '#1 - Best Daddy in the World',
-    company: 'My family since 2014',
-    year: '2014',
-    description: `Judges: Alex (${judges[0].getAge()} yr.), Victoria (${judges[1].getAge()} yr.) and Cecilia (${judges[2].getAge()} yr.).`,
-    logo: '/hearth.svg',
-    bgColor: '#ffffff',
-    buzzwords: ['Team Leadership', 'Cross-functional Teams', 'Team Building']
   }
 ];

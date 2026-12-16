@@ -77,7 +77,7 @@ export default function Contact() {
               <ContactInfo
                 icon={FaLinkedin}
                 text="LinkedIn"
-                link="https://fi.linkedin.com/in/max-salmi-3b648559"
+                link="https://www.linkedin.com/in/maxsalmi"
               />
               <ContactInfo
                 icon={FaGithub}
@@ -91,25 +91,25 @@ export default function Contact() {
             <h3 className="text-2xl font-semibold mb-6 text-left">References</h3>
             <div className="space-y-6">
               <Reference
-                name="Kim Salmi"
+                name="Kim S."
                 role="CTO"
                 company="Duunitori"
                 companyUrl="https://duunitori.fi"
               />
               <Reference
-                name="Jasse Marin"
+                name="Jasse M."
                 role="Product Manager, Advertising"
                 company="Schibsted"
                 companyUrl="https://www.schibsted.com"
               />
               <Reference
-                name="Agustí Pellicer"
+                name="Agustí P."
                 role="Engineering Manager"
                 company="Schibsted"
                 companyUrl="https://www.schibsted.com"
               />
               <Reference
-                name="Marko Leivo"
+                name="Marko L."
                 role="Sales Manager"
                 company="Audi Center"
                 companyUrl="https://www.audicenter.fi"

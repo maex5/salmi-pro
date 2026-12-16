@@ -1,5 +1,3 @@
-import { judges } from './judges';
-
 export interface ExperienceItem {
   title: string;
   company: string;
@@ -26,17 +24,52 @@ const techColors = {
 
 export const experiences: ExperienceItem[] = [
   {
+    title: 'Yield Manager',
+    company: 'Vend (formerly Schibsted Marketplaces)',
+    period: 'Jul 2026 - Present',
+    description: `Vend's first Yield Manager. I grow revenue from existing advertising inventory across the Nordic marketplaces FINN, Blocket, Bytbil, Tori, Oikotie, DBA and Bilbasen.
+
+- Find setup faults that cost revenue and get them fixed: sizes missing from the header bidding wrapper, app rendering bugs, SSPs that stopped bidding
+- Benchmark our header bidding setup against other European marketplaces: identity signals, bidder roster, floors and ads.txt
+- Floor prices, placement, format and package decisions, each tested against a baseline and a control, with a revert condition
+- Built an AI yield workspace with agents and MCP connections to Google Ad Manager, Relevant Yield and Snowflake. Colleagues across Vend Advertising use it to answer their own yield questions`,
+    technologies: ['Yield', 'GAM', 'Prebid.js', 'Header Bidding', 'SSP', 'Relevant Yield', 'A/B Testing', 'AI Agents', 'MCP', 'Claude Code', 'Snowflake'],
+    logo: '/schibsted_logo.png',
+    bgColor: '#ffffff'
+  },
+  {
+    title: 'Board Member',
+    company: 'Vend (formerly Schibsted Marketplaces)',
+    period: 'May 2025 - Present',
+    description: 'Employee-elected deputy board member.',
+    technologies: ['Strategic Planning', 'Stakeholder Management'],
+    logo: '/schibsted_logo.png',
+    bgColor: '#ffffff'
+  },
+  {
+    title: 'Advertising Technology Manager',
+    company: 'Vend (formerly Schibsted Marketplaces)',
+    period: 'May 2025 - Jul 2026',
+    description: `Ad Tech Manager for Vend's Nordic marketplaces: FINN, Blocket, Bytbil, Tori, Oikotie, DBA and Bilbasen.
+
+- Helped lead the move of four markets from Xandr Monetize to one Google Ad Manager and Prebid header bidding stack
+- Rolled out and ran Google Ad Manager, Prebid.js, Relevant Yield, Adnami and AdSense for Search across markets
+- Worked with product, commercial and engineering teams in four countries, and mentored teams on platform adoption`,
+    technologies: ['Ad Tech', 'GAM', 'Prebid.js', 'Xandr', 'Relevant Yield', 'Adnami', 'AFS', 'Cross-functional Teams', 'Mentoring'],
+    logo: '/schibsted_logo.png',
+    bgColor: '#ffffff'
+  },
+  {
     title: 'Advertising Technology Manager',
     company: 'Schibsted Suomi',
-    period: 'Oct 2020 - Present',
-    description: `I started at Schibsted Marketplaces Finland as the Advertising Technology Manager, responsible for ad tech across Tori.fi, Oikotie.fi, Rakentaja.fi, Sähkövertailu.fi, and Puutarhanet. Our ad stack covered everything from data to programmatic and direct ads, ensuring effective monetization and scalability.
+    period: 'Oct 2020 - May 2025',
+    description: `Advertising Technology Manager for Schibsted Marketplaces Finland: Tori, Oikotie, Rakentaja, Sähkövertailu and Puutarhanet. The ad stack covered data, programmatic and direct campaigns.
 
-Over time, my role has expanded to a Nordic-wide focus, optimizing advertising technology across Tori, Oikotie, FINN, Blocket, DBA, and Bilbasen, platforms that serve millions of users daily across Finland, Sweden, Denmark, and Norway. My expertise spans programmatic advertising, Google Ads/GAM, Xandr, AFS, Relevant, Adnami, and other advanced ad solutions, ensuring scalable and high-performing systems.
-
-I specialize in integrating and managing ad technologies, mentoring teams, and driving cross-country collaboration. I've played a key role in transitioning to new advertising platforms, leading modernization efforts to enhance efficiency, scalability, and performance. A significant portion of our services has already successfully migrated.
-
-Beyond ad tech, I bridge business and technical needs, working closely with leadership and stakeholders to align strategy, research solutions, and ensure seamless execution. I also leverage AI-driven tools and automation to streamline workflows, improve efficiency, and drive innovation in digital advertising.`,
-    technologies: ['Ad Tech', 'Programmatic', 'Header Bidding', 'Prebid.js', 'Ad Operations', 'AI Tools', 'ChatGPT', 'Copilot', 'Automation', 'Performance Optimization', 'Revenue Growth', 'Team Leadership', 'Project Management', 'Cross-functional Teams', 'Strategic Planning', 'Stakeholder Management', 'Team Building', 'Mentoring', 'Technical Leadership'],
+- Grew the role from Finland to a Nordic scope across FINN, Blocket, DBA and Bilbasen
+- Ran Google Ad Manager, Xandr, AdSense for Search, Relevant Yield and Adnami
+- Started the move from Xandr Monetize to Google Ad Manager and Prebid, with Finland first
+- Worked with leadership on ad stack strategy and vendor choices, and used AI tools and automation to cut manual work`,
+    technologies: ['Ad Tech', 'Programmatic', 'GAM', 'Xandr', 'AFS', 'Relevant Yield', 'Adnami', 'Automation', 'Technical Leadership'],
     logo: '/schibsted_logo.png',
     bgColor: '#ffffff'
   },
@@ -53,7 +86,7 @@ Beyond ad tech, I bridge business and technical needs, working closely with lead
     title: 'Ad Tech Specialist',
     company: 'Tori.fi, Schibsted Media Group',
     period: 'Apr 2019 - Oct 2020',
-    description: 'I\'m an software developer on the biggest online marketplace in Finland. As an ad tech specialist I do everything that has to do with advertising on Tori.fi. My main responsibilities are: planning and developing new (and better performing) ad solutions, programmatic, data, UX, performance analysis, GDPR, Scrum master, troubleshooting, client/agency/sales meetings, documentation, integrations and keeping the banners running smoothly.',
+    description: 'Software developer on Tori.fi, Finland\'s biggest online marketplace, responsible for everything advertising: new and better-performing ad solutions, programmatic, data, UX, performance analysis, GDPR, integrations, and client, agency and sales meetings. Also Scrum master.',
     technologies: ['Ad Tech', 'Ad Operations', 'Performance Marketing', 'Data Analytics', 'Revenue Growth', 'Project Management', 'Scrum', 'Cross-functional Teams', 'Stakeholder Management'],
     logo: '/tori.png',
     bgColor: '#ffffff'

@@ -3,7 +3,7 @@
 import React from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { FaGithub, FaLinkedin, FaTwitter } from 'react-icons/fa'
+import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa'
 
 const SocialLink = ({ href, icon: Icon, label }: { href: string; icon: any; label: string }) => (
   <Link
@@ -35,7 +35,13 @@ export default function Header() {
           <h1 className="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-white to-gray-400 text-transparent bg-clip-text">
             Max Salmi
           </h1>
-          <p className="text-xl text-gray-400">Ad Tech | Software development | Sales</p>
+          <p className="text-xl text-gray-400 text-center">Yield & Ad Tech | Programmatic | AI agents in advertising</p>
+          <p className="text-gray-500 mt-2">Helsinki, Finland</p>
+          <div className="flex gap-3 mt-6">
+            <SocialLink href="https://www.linkedin.com/in/maxsalmi" icon={FaLinkedin} label="LinkedIn" />
+            <SocialLink href="https://github.com/maex5" icon={FaGithub} label="GitHub" />
+            <SocialLink href="mailto:max.salmi@me.com" icon={FaEnvelope} label="Email" />
+          </div>
         </div>
       </div>
     </header>

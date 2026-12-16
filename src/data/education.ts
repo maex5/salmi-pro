@@ -11,7 +11,7 @@ export const education: Education[] = [
   {
     school: 'Laurea University of Applied Sciences',
     degree: 'Bachelor of Business Administration (BBA) / Information technology',
-    period: '2013 - 2017',
+    period: '2013 - 2016',
     description: 'Studied Business Information Technology with a focus on software development, web technologies, and digital business.',
     schoolLogo: '/laurea.jpg',
     subjects: [

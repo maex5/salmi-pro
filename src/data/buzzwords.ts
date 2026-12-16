@@ -7,12 +7,12 @@ export interface BuzzwordGroup {
 export const buzzwordGroups: BuzzwordGroup[] = [
   {
     title: 'Advertising Technology & Monetization',
-    words: ['Ad Tech', 'Programmatic', 'GAM', 'Header Bidding', 'Prebid.js', 'Xandr', 'Ad Operations', 'AFS', 'Adnami', 'SSP', 'Ad Tech Platform', 'Ad Monetization', 'Social Media', 'SEO', 'Promotion'],
+    words: ['Ad Tech', 'Yield', 'Relevant Yield', 'Programmatic', 'GAM', 'Header Bidding', 'Prebid.js', 'Xandr', 'Ad Operations', 'AFS', 'Adnami', 'SSP', 'Ad Tech Platform', 'Ad Monetization', 'Social Media', 'SEO', 'Promotion'],
     color: { borderColor: '#60a5fa' }
   },
   {
     title: 'Data & Performance Analytics',
-    words: ['Data Analytics', 'A/B Testing', 'Performance Marketing', 'Business Intelligence', 'Campaign Analytics', 'ROI Analysis', 'Performance Optimization', 'Revenue Analytics'],
+    words: ['Data Analytics', 'Snowflake', 'A/B Testing', 'Performance Marketing', 'Business Intelligence', 'Campaign Analytics', 'ROI Analysis', 'Performance Optimization', 'Revenue Analytics'],
     color: { borderColor: '#4ade80' }
   },
   {
@@ -27,7 +27,7 @@ export const buzzwordGroups: BuzzwordGroup[] = [
   },
   {
     title: 'AI & Automation',
-    words: ['AI Tools', 'Cursor', 'ChatGPT', 'Copilot', 'Automation'],
+    words: ['AI Tools', 'AI Agents', 'MCP', 'Claude Code', 'Cursor', 'ChatGPT', 'Copilot', 'Automation'],
     color: { borderColor: '#f87171' }
   },
   {

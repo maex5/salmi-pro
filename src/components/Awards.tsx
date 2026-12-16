@@ -3,45 +3,35 @@
 import Image from 'next/image';
 import { FaTrophy } from 'react-icons/fa';
 import { awards } from '@/data/awards';
-import { buzzwordGroups, type BuzzwordGroup } from '@/data/buzzwords';
+import { buzzwordGroups } from '@/data/buzzwords';
 
 interface Award {
   title: string;
   company: string;
   year: string;
   description: string;
-  logo: string;
+  logo?: string;
   bgColor?: string;
   links?: { text: string; url: string }[];
   buzzwords?: string[];
 }
-
-function calculateAge(birthDate: Date): number {
-  const today = new Date();
-  let age = today.getFullYear() - birthDate.getFullYear();
-  const m = today.getMonth() - birthDate.getMonth();
-  if (m < 0 || (m === 0 && today.getDate() < birthDate.getDate())) {
-    age--;
-  }
-  return age;
-}
-
-const alexAge = calculateAge(new Date(2014, 1)); // February 2014
-const victoriaAge = calculateAge(new Date(2015, 6)); // July 2015
-const ceciliaAge = calculateAge(new Date(2019, 6)); // July 2019
 
 const AwardCard = ({ award }: { award: Award }) => {
   const content = (
     <>
       <div className="relative w-12 h-12 sm:w-16 sm:h-16 rounded-full overflow-hidden" style={{ backgroundColor: award.bgColor }}>
         <div className="absolute inset-2 sm:inset-3">
-          <Image
-            src={award.logo}
-            alt={`${award.company} logo`}
-            fill
-            sizes="(max-width: 48px) 100vw, 64px"
-            className="object-contain"
-          />
+          {award.logo ? (
+            <Image
+              src={award.logo}
+              alt={`${award.company} logo`}
+              fill
+              sizes="(max-width: 48px) 100vw, 64px"
+              className="object-contain"
+            />
+          ) : (
+            <FaTrophy className="w-full h-full text-yellow-500" />
+          )}
         </div>
       </div>
       <div className="flex-1 min-w-0">
@@ -74,7 +64,8 @@ const AwardCard = ({ award }: { award: Award }) => {
               return (
                 <span
                   key={word}
-                  className={`text-xs px-3 py-1 rounded-full ${group?.color || 'from-gray-400/20 to-gray-400/20 border-gray-400/40'} border border-opacity-40`}
+                  className="text-xs px-3 py-1 rounded-full border text-gray-200 bg-white/5"
+                  style={{ borderColor: group?.color.borderColor ?? 'rgba(156,163,175,0.4)' }}
                 >
                   {word}
                 </span>

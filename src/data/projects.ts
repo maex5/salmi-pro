@@ -6,7 +6,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     title: 'Housepipe Oy',
-    link: 'http://housepipe.fi'
+    link: 'https://housepipe.fi'
   },
   {
     title: 'MIX Nordic',
@@ -17,19 +17,11 @@ export const projects: Project[] = [
     link: 'https://energiatila.fi/'
   },
   {
-    title: 'Madisson Beauty',
-    link: 'portfolio/madissonbeauty_desktop.png'
-  },
-  {
     title: 'Agoedu',
     link: 'http://agoedu.com/'
   },
   {
-    title: 'Galaxy of Words',
-    link: 'http://www.galaxyofwords.com/'
-  },
-  {
     title: 'Tunn.us',
-    link: 'http://tunn.us/'
+    link: 'https://tunn.us/'
   }
 ];

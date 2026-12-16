@@ -1,5 +1,5 @@
 import React from 'react'
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
 import { Inter } from 'next/font/google'
 import './globals.css'
 import './reset.css'
@@ -9,13 +9,14 @@ import Script from 'next/script'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Max Salmi | Ad Tech Manager & Software Engineer',
-  description: 'Personal portfolio of Max Salmi - Ad Tech Manager and Software Engineer specializing in digital advertising technology and software development',
-  keywords: 'Max Salmi, Ad Tech, Software Engineering, Digital Advertising, Programmatic, Google Ads, GAM, Header Bidding, Prebid.js, JavaScript, TypeScript, React',
+  metadataBase: new URL('https://salmi.pro'),
+  title: 'Max Salmi | Yield & Ad Tech Manager',
+  description: 'Max Salmi: yield and ad tech across the Nordic marketplaces, programmatic, header bidding and AI agents in advertising.',
+  keywords: 'Max Salmi, Yield, Ad Tech, AI agents, MCP, Software Engineering, Digital Advertising, Programmatic, Google Ads, GAM, Header Bidding, Prebid.js, JavaScript, TypeScript, React',
   authors: [{ name: 'Max Salmi' }],
   openGraph: {
-    title: 'Max Salmi | Ad Tech Manager & Software Engineer',
-    description: 'Personal portfolio of Max Salmi - Ad Tech Manager and Software Engineer specializing in digital advertising technology and software development',
+    title: 'Max Salmi | Yield & Ad Tech Manager',
+    description: 'Max Salmi: yield and ad tech across the Nordic marketplaces, programmatic, header bidding and AI agents in advertising.',
     url: 'https://salmi.pro',
     siteName: 'Max Salmi Portfolio',
     locale: 'en_US',
@@ -23,22 +24,26 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Max Salmi | Ad Tech Manager & Software Engineer',
-    description: 'Personal portfolio of Max Salmi - Ad Tech Manager and Software Engineer specializing in digital advertising technology and software development',
+    title: 'Max Salmi | Yield & Ad Tech Manager',
+    description: 'Max Salmi: yield and ad tech across the Nordic marketplaces, programmatic, header bidding and AI agents in advertising.',
     creator: '@maex5',
   },
   robots: {
     index: true,
     follow: true,
   },
-  viewport: {
-    width: 'device-width',
-    initialScale: 1,
-  },
   alternates: {
     canonical: 'https://salmi.pro'
   }
 }
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  themeColor: '#000000',
+}
+
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID
 
 export default function RootLayout({
   children,
@@ -47,21 +52,23 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <head>
-        <Script
-          src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA_ID}`}
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', '${process.env.NEXT_PUBLIC_GA_ID}');
-          `}
-        </Script>
-      </head>
       <body className={inter.className}>
+        {GA_ID && (
+          <>
+            <Script
+              src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
+              strategy="afterInteractive"
+            />
+            <Script id="google-analytics" strategy="afterInteractive">
+              {`
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){dataLayer.push(arguments);}
+                gtag('js', new Date());
+                gtag('config', '${GA_ID}');
+              `}
+            </Script>
+          </>
+        )}
         <ThemeProvider>
           <main className="min-h-screen bg-gradient-to-b from-gray-900 via-gray-900 to-black">
             {children}
