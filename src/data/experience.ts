@@ -34,8 +34,8 @@ export const experiences: ExperienceItem[] = [
 - Floor prices, placement, format and package decisions, each tested against a baseline and a control, with a revert condition
 - Built an AI yield workspace with agents and MCP connections to Google Ad Manager, Relevant Yield and Snowflake. Colleagues across Vend Advertising use it to answer their own yield questions`,
     technologies: ['Yield', 'GAM', 'Prebid.js', 'Header Bidding', 'SSP', 'Relevant Yield', 'A/B Testing', 'AI Agents', 'MCP', 'Claude Code', 'Snowflake'],
-    logo: '/schibsted_logo.png',
-    bgColor: '#ffffff'
+    logo: '/vend.svg',
+    bgColor: '#7A2822'
   },
   {
     title: 'Board Member',
@@ -43,8 +43,8 @@ export const experiences: ExperienceItem[] = [
     period: 'May 2025 - Present',
     description: 'Employee-elected deputy board member.',
     technologies: ['Strategic Planning', 'Stakeholder Management'],
-    logo: '/schibsted_logo.png',
-    bgColor: '#ffffff'
+    logo: '/vend.svg',
+    bgColor: '#7A2822'
   },
   {
     title: 'Advertising Technology Manager',
@@ -56,8 +56,8 @@ export const experiences: ExperienceItem[] = [
 - Rolled out and ran Google Ad Manager, Prebid.js, Relevant Yield, Adnami and AdSense for Search across markets
 - Worked with product, commercial and engineering teams in four countries, and mentored teams on platform adoption`,
     technologies: ['Ad Tech', 'GAM', 'Prebid.js', 'Xandr', 'Relevant Yield', 'Adnami', 'AFS', 'Cross-functional Teams', 'Mentoring'],
-    logo: '/schibsted_logo.png',
-    bgColor: '#ffffff'
+    logo: '/vend.svg',
+    bgColor: '#7A2822'
   },
   {
     title: 'Advertising Technology Manager',

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:svgjs="http://svgjs.dev/svgjs" width="16" height="16"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="8" cy="8" r="8" fill="#7A2822"></circle>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5.92 4C4.85961 4 4 4.85961 4 5.92V12H12V5.92C12 4.85961 11.1404 4 10.08 4H5.92ZM6.00045 8.66667C6.00045 7.5621 6.89588 6.66667 8.00045 6.66667C9.10502 6.66667 10.0005 7.5621 10.0005 8.66667V12H8.66644V9.33333H7.33311V12H6.00045V8.66667Z" fill="white"></path>
+</svg><style>@media (prefers-color-scheme: light) { :root { filter: none; } }
+@media (prefers-color-scheme: dark) { :root { filter: none; } }
+</style></svg>
